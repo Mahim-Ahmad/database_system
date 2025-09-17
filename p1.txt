@@ -1,0 +1,18 @@
+CREATE DATABASE games; 
+USE games; 
+
+CREATE TABLE fav_games( 
+    id int NOT NULL, 
+    name varchar(20), 
+    popularity int, PRIMARY KEY (id)
+ ); 
+
+
+INSERT INTO fav_games VALUES(1,'football',10); 
+INSERT INTO fav_games VALUES(2,'cricket',9); 
+INSERT INTO fav_games VALUES(3,'golf',4); 
+
+SELECT * from fav_games;
+
+#delet table
+DROP TABLE IF EXISTS student;
