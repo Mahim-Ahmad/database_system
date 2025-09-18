@@ -6,13 +6,56 @@ CREATE TABLE fav_games(
     name varchar(20), 
     popularity int, PRIMARY KEY (id)
  ); 
+ 
 
 
 INSERT INTO fav_games VALUES(1,'football',10); 
 INSERT INTO fav_games VALUES(2,'cricket',9); 
 INSERT INTO fav_games VALUES(3,'golf',4); 
 
+
+/////////////////////////////////////////
+
+CREATE TABLE fav_games( 
+    id int NOT NULL, 
+    name varchar(20), 
+    popularity int DEFAULT '0', 
+    age int CHECK(age>0),
+    NID varchar(16) UNIQUE,
+    PRIMARY KEY (id)
+ ); 
+
 SELECT * from fav_games;
 
 #delet table
 DROP TABLE IF EXISTS student;
+
+#add table attribute
+
+ALTER TABLE fav_games ADD(
+cgpa decimal(3,2),
+    hobby varchar (20)
+
+);
+
+#show table
+SELECT * from fav_games;
+
+#delet colam or attribute
+ALTER TABLE fav_games DROP COLUMN cgpa; #cgpa is coluam name
+
+
+#table data type chage
+ALTER TABLE fav_games MODIFY name varchar(30);
+
+#table name change
+RENAME TABLE fav_games TO othername;
+
+
+#foraign KEY
+
+CREATE TABLE result(
+    id int UNIQUE,
+    cgpa float,
+    FOREIGN KEY(id) REFERENCES fav_games(id)
+    );
