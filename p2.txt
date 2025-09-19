@@ -1,0 +1,23 @@
+#update table row value
+
+UPDATE fav_games
+SET name = 'masud'
+WHERE id = 3;
+
+\\\\\\\\\\\\\\\\\\\\\
+
+UPDATE fav_games
+SET name = 'killer'
+WHERE id = '5';
+
+#delet table row value
+
+DELETE FROM fav_games
+WHERE id = '1';  
+#jodi id attribut a foraign key ses thake tahole age onno table ar ta delet kore pore delet korte hobe
+ 
+ ///////////////
+
+DELETE FROM fav_games
+WHERE NID IS null;
+
