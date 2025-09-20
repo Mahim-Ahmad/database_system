@@ -21,3 +21,57 @@ WHERE id = '1';
 DELETE FROM fav_games
 WHERE NID IS null;
 
+
+#sharch all valu with colum name in a table//colum feltaring
+
+SELECT colam-name,colan=m0name FROM table_name;
+
+#calcuation in code 
+SELECT colam-name,colan=m0name*12 (somthing like that) FROM table_name;
+SELECT id,name,popularity*12 "per-year" FROM fav_games; #colum name change"somthing"
+SELECT id,name,(salary+sallary*NVL(commition-parsent,0))"salary comm" FROM fav_games;#null vallu ar jonnoh
+
+#add two string
+SELECT concat(name ,' ', name)"full-name",name FROM fav_games;
+SELECT concat("Full name is : ",name ,' ', name)"full-name",name FROM fav_games;
+
+#delet same row
+SELECT DUSTINCT name FROM fav_games;
+
+#table charecterstice like int char
+DESCRIBE fav_games;
+
+#sharch information
+
+SELECT id,name,salary FROM fav_games WHERE id=1;
+SELECT id,name,salary FROM fav_games WHERE id>1;
+SELECT id,name,salary FROM fav_games WHERE salary IS not null;
+SELECT id,name,salary FROM fav_games WHERE salary IS  null;
+SELECT id,name,salary FROM fav_games WHERE salary BETWEEN 70 AND 100;
+SELECT id,name,salary FROM fav_games WHERE salary IN (1,2,3);#deya gula show korbe
+SELECT id,name,salary FROM fav_games WHERE salary NOT IN (1,2,3);#deya gula show korbe
+
+SELECT id,name,salary FROM fav_games WHERE id=somthing AND salary=somthing;
+SELECT id,name,salary FROM fav_games WHERE id=somthing OR salary=somthing;
+
+
+
+
+
+
+#not equal dehai <> aita diye
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
