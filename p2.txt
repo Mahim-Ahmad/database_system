@@ -43,7 +43,7 @@ DESCRIBE fav_games;
 
 #sharch information
 
-SELECT id,name,salary FROM fav_games WHERE id=1;
+SELECT id,name,salary FROM fav_games WHERE id=1;#= ar poriborte (LIKE) use kora jai
 SELECT id,name,salary FROM fav_games WHERE id>1;
 SELECT id,name,salary FROM fav_games WHERE salary IS not null;
 SELECT id,name,salary FROM fav_games WHERE salary IS  null;
@@ -54,12 +54,38 @@ SELECT id,name,salary FROM fav_games WHERE salary NOT IN (1,2,3);#deya gula show
 SELECT id,name,salary FROM fav_games WHERE id=somthing AND salary=somthing;
 SELECT id,name,salary FROM fav_games WHERE id=somthing OR salary=somthing;
 
-
-
-
-
-
 #not equal dehai <> aita diye
+
+#LIKE ar use
+SELECT id,name,salary FROM fav_games WHERE id LIKE 'K___;#K ar pore any 3 ta character thaka lekhaa gulu sho korbe
+SELECT id,name,salary FROM fav_games WHERE id LIKE '%s%;#s ar age ba pore any character thaka lekhaa gulu sho korbe
+SELECT id,name,salary FROM fav_games WHERE id LIKE '___;# 3 ta character thaka lekhaa gulu sho korbe
+
+
+#lower case upercase
+SELECT Lower(name) FROM fav_games WHERE id LIKE 'K___;#K ar pore any 3 ta character thaka lekhaa gulu sho korbe
+SELECT id,name,round(salary) FROM fav_games WHERE id>1; 
+
+TRUNCATE(salary,1)#0.222 ke 0.2 kore DEbe
+mod(10,3)#bag kore ans
+
+SELECT sysdate() FROM employe;#sysdate oi somoi ar time dekhai 
+
+#week nirnoy
+
+SELECT name,datefiff(sysdate(),hire_date)/7"week emoloye"
+FROM employe
+WHERE department_id=10; 
+
+#sorting
+SELECT name,datefiff(sysdate(),hire_date)/7"week emoloye"
+FROM employe
+WHERE department_id=10 ORDER by name ASC;#assanding
+
+SELECT name,datefiff(sysdate(),hire_date)/7"week emoloye"
+FROM employe
+WHERE department_id=10 ORDER by name DESC;#desandings
+
 
 
 
